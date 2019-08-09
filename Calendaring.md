@@ -3,11 +3,15 @@ The primary purpose of this handbook is to document, analyze and optimize the sy
 .. contents::
     :backlinks: top
 
+==================================================
 ## Calendar Management 
+==================================================
 
 If you're scheduling time with me, the below outlines the algorithm I try to use for managing meetings. I may delegate scheduling and rescheduling to a member of our team or a bot. 
 
+---------------------------------------------------------
 ### Meeting Types:
+---------------------------------------------------------
 
 * 1:1s with department heads
 * VCs (partners and managing directors)
@@ -16,7 +20,9 @@ If you're scheduling time with me, the below outlines the algorithm I try to use
 * IC interviews
 * Referrals
 
+---------------------------------------------------------
 ### General guidelines: 
+---------------------------------------------------------
 
 - Meetings should be scheduled for 25 minutes on weekdays between 0800 and 1400 Palo Alto time
 - Meetings with partners or managing directors of VC firms should be scheduled for 45 minutes on weekdays
