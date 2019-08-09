@@ -25,11 +25,11 @@ Time when not in meetings is for messaging, email, and individual work.
 
 #### Pre-meeting Checklist:
 
-*  `Run of Show` email prepared at least 24 hours in advance of next day's meetings. Email includes: table of meetings (time, attendee(s), etc.), summary of new attendees included as appendix
+1.  `Run of Show` email prepared at least 24 hours in advance of next day's meetings. Email includes: table of meetings (time, attendee(s), etc.), summary of new attendees included as appendix
   * Summary should include: LinkedIn profile, highlights (Twitter, blog posts)
   * For Week 2 welcome meetings, include: LinkedIn profile, manager name, role, and a link to their welcome post
-* Meetings should be re-confirmed with attendees at least 24 hours in advance 
-* Executive interview invitations should include CEO phone number as backup, and Zoom links should be double-checked
+2. Meetings should be re-confirmed with attendees at least 24 hours in advance 
+3. Executive interview invitations should include CEO phone number as backup, and Zoom links should be double-checked
 
 
 ### Advisers 
