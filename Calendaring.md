@@ -4,6 +4,15 @@ The primary purpose of this handbook is to document, analyze and optimize the sy
 
 If you're scheduling time with me, the below outlines the algorithm I try to use for managing meetings. I may delegate scheduling and rescheduling to a member of our team or a bot. 
 
+### Meeting Types:
+
+* 1:1s with department heads
+* VCs (partners and managing directors)
+* Adviser
+* Week 2 Welcomes
+* IC interviews
+* Referrals
+
 ### General guidelines: 
 
 - Meetings should be scheduled for 25 minutes on weekdays between 0800 and 1400 Palo Alto time
@@ -23,7 +32,8 @@ If you're scheduling time with me, the below outlines the algorithm I try to use
 
 Time when not in meetings is for messaging, email, and individual work. 
 
-#### Pre-meeting Checklist:
+
+### Pre-meeting Checklist:
 
 1.  `Run of Show` email prepared at least 24 hours in advance of next day's meetings. Email includes: table of meetings (time, attendee(s), etc.), summary of new attendees included as appendix
   * Summary should include: LinkedIn profile, highlights (Twitter, blog posts)
