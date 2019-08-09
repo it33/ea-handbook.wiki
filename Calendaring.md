@@ -1,7 +1,7 @@
 The primary purpose of this handbook is to document, analyze and optimize the systems in which CEO tasks are administrated by the support team, specifically executive assistant ("EA") in order for the CEO to provide higher levels of service to the company. 
 
 ## Calendar Management 
-==================================================
+---------------------------------------------------------
 
 
 
@@ -39,6 +39,7 @@ Time when not in meetings is for messaging, email, and individual work.
 
 
 ### Pre-meeting Checklist:
+---------------------------------------------------------
 
 1.  `Run of Show` email prepared at least 24 hours in advance of next day's meetings. Email includes: table of meetings (time, attendee(s), etc.), summary of new attendees included as appendix
   * Summary should include: LinkedIn profile, highlights (Twitter, blog posts)
@@ -48,12 +49,14 @@ Time when not in meetings is for messaging, email, and individual work.
 
 
 ### Advisers 
+---------------------------------------------------------
 
 CEO meets regularly with advisers (See bios and contacts in [access-controlled database](https://airtable.com/shresRqSDFcqCN6lz)). 
 
 **Note**: Any requests (e.g. interviewing exec candidates, etc.) to advisers other than calendaring should include CEO on CC so that any questions can be quickly answered. 
 
 ### Scheduling
+---------------------------------------------------------
 
 Below are guidelines for scheduling and calendaring meetings.
 
@@ -62,6 +65,7 @@ Below are guidelines for scheduling and calendaring meetings.
 When the meeting is neither an informational meeting nor a candidate interview, the calendar invitation's subject should include the referral's name, CEO's name, and "Re: Mattermost" (e.g. Joan Thomas-Ian Tien Re: Mattermost). (Calendar Color: Tomato) 
 
 ### Rescheduling 
+---------------------------------------------------------
 
 Sometimes I need to reschedule meetings and below outlines how I try to prioritize rescheduling and whether the rescheduling is done by me ("self-managed") or someone on our team ("delegated").
 
@@ -102,6 +106,7 @@ Note: If 1-1 is weekly or bi-weekly, please cancel, otherwise, reschedule
 - Time allocated for travel when it's typically okay to take phone calls (Calendar Color: Sage) 
 
 ## Travel 
+---------------------------------------------------------
 
 ### Booking Travel
 
