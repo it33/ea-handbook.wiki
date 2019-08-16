@@ -42,7 +42,7 @@ Time when not in meetings is for messaging, email, and individual work.
 ---------------------------------------------------------
 
 1.  `Run of Show` email prepared at least 24 hours in advance of next day's meetings. Email includes: table of meetings (time, attendee(s), etc.), summary of new attendees included as appendix
-  * Summary should include: LinkedIn profile, highlights (Twitter, blog posts)
+  * Summary should include: LinkedIn profile, former roles (Note: Always note former founder roles), highlights (Twitter, blog posts)
   * For Week 2 welcome meetings, include: LinkedIn profile, manager name, role, referrer (if a staff member), any pronunciation for names, and a link to their welcome post
 2. Meetings should be re-confirmed with attendees at least 24 hours in advance 
 3. Executive interview invitations should include CEO phone number as backup, and Zoom links should be double-checked
