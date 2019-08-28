@@ -25,6 +25,7 @@ If you're scheduling time with me, the below outlines the algorithm I try to use
 - 1:1 meetings with department heads should be scheduled for 25 minutes on weekdays and are held bi-weekly or weekly
 - New department heads should have 1-1s on Mondays and Fridays for 25 minutes for the first 8 weeks 
 - Existing meetings on [Canadian and US holidays](https://docs.mattermost.com/process/working-at-mattermost.html) should be rescheduled or cancelled. No additional meetings (internal or external) should be scheduled on those days.
+- EA sends CEO's schedule to SO each Monday and Friday via email, as well as any updates as they occur. NOTE: If CEO will miss breakfast, EA should notify SO in advance so that breakfast is not prepared that morning.
 
 - The following guidelines on schedule are for San Francisco timezone: 
   - 0700-0830 SF time reserved for meetings with attendees outside North America
