@@ -32,7 +32,7 @@ If you're scheduling time with me, the below outlines the algorithm I try to use
     - IMPORTANT: A 0700 or 0730 call is not normal for the CEO and occurs during breakfast with family. The morning of the meeting EA should call or message CEO between 0500 and 0645 and confirm the CEO has changed the family schedule. 
   - 0830-0900 SF time reserved for Daily Checkin meeting     
   - 0900-1300 SF time is for conventional and standing meetings  
-  - 1300-1330 SF time for lunch (if ordering, default to non-spicy chicken salad with lettuce - NO kale), okay to reschedule but avoid skipping (which can lead to unhealthy snacking)   
+  - 1300-1330 SF time for lunch (if ordering, default to non-spicy chicken salad with lettuce - NO kale and oil/vinegar or Italian dressing), okay to reschedule but avoid skipping (which can lead to unhealthy snacking)   
   - 1400-1530 SF time for overflow meetings 
   - 1530-1700 SF time for overflow overflow meetings 
 
